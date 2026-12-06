@@ -171,8 +171,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
     <p class="small" id="bk-sum"></p>
     <label id="day-l">Day</label>
     <div class="days" id="days" role="group" aria-labelledby="day-l"></div>
-    <label for="win">Arrival window</label>
-    <select id="win" style="margin-bottom:14px"><option>8–10 AM</option><option>10 AM–12 PM</option><option>12–2 PM</option><option>2–4 PM</option></select>
+    <label for="slot">Arrival window</label>
+    <select id="slot" style="margin-bottom:14px"><option>8–10 AM</option><option>10 AM–12 PM</option><option>12–2 PM</option><option>2–4 PM</option></select>
     <div class="row">
       <div><label for="nm">Name</label><input id="nm" autocomplete="name"></div>
       <div><label for="em">Email</label><input id="em" type="email" autocomplete="email"></div>
@@ -264,8 +264,8 @@ $("bk").addEventListener("submit",ev=>{
   $("err").textContent="";
   const d=days[day].toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric"});
   drawTl(2);
-  $("mail").innerHTML=`<div class="mail"><b>To: ${esc(em)}</b><b>Subject: Your Tidewell clean is requested for ${esc(d)}</b><p style="margin:.6em 0 0">Hi ${esc(nm.split(" ")[0])}, thanks for booking! We have you down for ${esc(TYPE[quote.type].n.toLowerCase())} (${quote.beds} bed / ${quote.baths} bath, ${esc(quote.fq)}) on ${esc(d)}, arriving ${esc($("win").value)}. Your price is ${money(quote.total)} per visit. We'll confirm your cleaner by this evening. Reply to this email to change anything.</p></div>
-  <div class="mail"><b>Owner alert (text to the owner's phone)</b><p style="margin:.6em 0 0">New booking: ${esc(nm)}, ZIP ${esc(zip)}, ${esc(d)} ${esc($("win").value)}, ${money(quote.total)}. Tap to confirm.</p></div>`;
+  $("mail").innerHTML=`<div class="mail"><b>To: ${esc(em)}</b><b>Subject: Your Tidewell clean is requested for ${esc(d)}</b><p style="margin:.6em 0 0">Hi ${esc(nm.split(" ")[0])}, thanks for booking! We have you down for ${esc(TYPE[quote.type].n.toLowerCase())} (${quote.beds} bed / ${quote.baths} bath, ${esc(quote.fq)}) on ${esc(d)}, arriving ${esc($("slot").value)}. Your price is ${money(quote.total)} per visit. We'll confirm your cleaner by this evening. Reply to this email to change anything.</p></div>
+  <div class="mail"><b>Owner alert (text to the owner's phone)</b><p style="margin:.6em 0 0">New booking: ${esc(nm)}, ZIP ${esc(zip)}, ${esc(d)} ${esc($("slot").value)}, ${money(quote.total)}. Tap to confirm.</p></div>`;
   $("mail").scrollIntoView({behavior:"smooth",block:"nearest"});
 });
 update();
