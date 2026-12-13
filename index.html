@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tidewell Home Cleaning (Demo)</title>
 <meta name="description" content="Demo website for a fictional cleaning company, built by Veyrcrest Solutions.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%230d3b66%22/%3E%3Cpath d=%22M6 14c3-3 6-3 10 0s7 3 10 0M6 20c3-3 6-3 10 0s7 3 10 0%22 stroke=%22%23ffc531%22 stroke-width=%222.5%22 fill=%22none%22 stroke-linecap=%22round%22/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
@@ -55,6 +56,7 @@ textarea{min-height:88px;resize:vertical}
 .price{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:6px 0 4px}
 .price strong{font-size:clamp(40px,6vw,56px);font-weight:800;line-height:1;white-space:nowrap}
 .small{font-size:13px;color:var(--soft)}
+.est .small{color:var(--soft)}
 .addons{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
 .chip{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border:1.5px solid var(--line);border-radius:999px;cursor:pointer;font-size:14px;font-weight:600;background:var(--bg);color:var(--ink);font-family:inherit}
 .chip[aria-pressed=true]{background:var(--tide);border-color:var(--tide);color:#fff}
@@ -102,6 +104,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
   <a class="btn" href="#book">Book a clean</a>
 </div></nav>
 
+<main>
 <header class="hero band" id="top"><div class="wrap">
   <div>
     <h1>A spotless home, booked in under a minute.</h1>
@@ -206,6 +209,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
   <div class="area"><span>Cedar Hollow</span><span>Brookfield Mills</span><span>East Larkin</span><span>Pinecrest Park</span><span>Willow Bend</span></div>
 </div></section>
 
+</main>
 <footer class="band"><div class="wrap">
   <div><strong style="color:#fff">Tidewell Home Cleaning</strong> (fictional)<br>Phone (555) 010-0147 · hello@tidewell.example</div>
   <div>Demo built by <strong style="color:#fff">Veyrcrest Solutions</strong><br>Website, online booking and lead follow-up for local service businesses.</div>

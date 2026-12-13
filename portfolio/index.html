@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veyrcrest Solutions: demo websites for local service businesses</title>
+<meta name="description" content="Working demo websites for cleaning, lawn and snow, plumbing and detailing businesses, built by Veyrcrest Solutions. All businesses shown are fictional.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%230f2a4a%22/%3E%3Cpath d=%22M8 10l8 13 8-13%22 stroke=%22%23c9d4e0%22 stroke-width=%223%22 fill=%22none%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22/%3E%3C/svg%3E">
+<style>
+:root{--navy:#0f2a4a;--blue:#1f6fd1;--silver:#c9d4e0;--ink:#13233a;--soft:#4b5d73;--bg:#f5f8fb;--card:#ffffff;--line:#dde5ee}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:var(--blue)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{background:var(--navy);color:#fff;padding:28px 0 56px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.02em}
+.brand svg{flex:none}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.15;margin:36px 0 12px;max-width:760px}
+header p{color:var(--silver);font-size:18px;max-width:640px;margin:0}
+.note{display:inline-block;margin-top:20px;font-size:14px;color:#fff;background:rgb(255 255 255/.1);border:1px solid rgb(255 255 255/.25);border-radius:999px;padding:6px 14px}
+main{margin-top:-32px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;box-shadow:0 8px 24px rgb(15 42 74/.06)}
+.tag{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--soft)}
+.card h2{font-size:21px;margin:6px 0 8px}
+.card p{color:var(--soft);margin:0 0 14px;flex:1}
+.card ul{margin:0 0 18px;padding-left:18px;color:var(--soft);font-size:15px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:12px;font-weight:600;text-decoration:none}
+.primary{background:var(--blue);color:#fff}
+.ghost{border:1.5px solid var(--line);color:var(--ink)}
+.bar{height:6px;border-radius:6px;margin:-22px -22px 18px;border-radius:16px 16px 0 0}
+section{padding:48px 0 0}
+section h2.h{font-size:24px;margin:0 0 14px}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;counter-reset:s}
+.how div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.how div::before{counter-increment:s;content:counter(s);display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--navy);color:#fff;font-weight:700;margin-bottom:8px}
+.how p{margin:0;color:var(--soft)}
+footer{margin-top:56px;padding:28px 0 40px;border-top:1px solid var(--line);color:var(--soft);font-size:14px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand">
+      <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1f6fd1"/><path d="M8 10l8 13 8-13" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Veyrcrest Solutions
+    </div>
+    <h1>Websites that let your customers get a price and book, without a phone call.</h1>
+    <p>A small web studio working with local service businesses in Union County, NJ. Click any demo below. Everything works on your phone.</p>
+    <span class="note">Every business shown here is fictional. Forms are demos and send nothing.</span>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="grid">
+    <article class="card">
+      <div class="bar" style="background:#0d3b66"></div>
+      <span class="tag">House cleaning</span>
+      <h2>Tidewell Home Cleaning</h2>
+      <p>Instant price for any home size, then a booking request in under a minute.</p>
+      <ul><li>Price estimator (bedrooms, baths, frequency, extras)</li><li>Booking request with arrival window</li><li>"What happens next" timeline</li></ul>
+      <div class="btns"><a class="btn primary" href="../">Open demo</a></div>
+    </article>
+    <article class="card">
+      <div class="bar" style="background:#1f6b3a"></div>
+      <span class="tag">Lawn care &amp; snow removal</span>
+      <h2>Evergrove Lawn &amp; Snow</h2>
+      <p>Quotes mowing, cleanups and seasonal snow plans in 30 seconds.</p>
+      <ul><li>Lawn and snow estimator</li><li>Service-area info</li><li>Owner inbox with CSV export</li></ul>
+      <div class="btns"><a class="btn primary" href="../lawn-snow/">Open demo</a><a class="btn ghost" href="../lawn-snow/inbox.html">Owner view</a></div>
+    </article>
+    <article class="card">
+      <div class="bar" style="background:#0b5cab"></div>
+      <span class="tag">Plumbing &amp; heating</span>
+      <h2>Brightwater Plumbing &amp; Heating</h2>
+      <p>Book an arrival window online, with a clear emergency path.</p>
+      <ul><li>Pick a day and arrival window</li><li>Emergency and gas-safety panel</li><li>Owner inbox with CSV export</li></ul>
+      <div class="btns"><a class="btn primary" href="../plumbing-heating/">Open demo</a><a class="btn ghost" href="../plumbing-heating/inbox.html">Owner view</a></div>
+    </article>
+    <article class="card">
+      <div class="bar" style="background:#6b2bd9"></div>
+      <span class="tag">Mobile detailing</span>
+      <h2>Gloss &amp; Go Mobile Detailing</h2>
+      <p>Build a package, see the price and time, pick a slot.</p>
+      <ul><li>Package builder by vehicle size</li><li>Before/after slider</li><li>Owner inbox with CSV export</li></ul>
+      <div class="btns"><a class="btn primary" href="../mobile-detailing/">Open demo</a><a class="btn ghost" href="../mobile-detailing/inbox.html">Owner view</a></div>
+    </article>
+  </div>
+
+  <section>
+    <h2 class="h">How it works</h2>
+    <div class="how">
+      <div><p>We look at how customers reach you today (phone, Facebook, Thumbtack, an existing tool like Jobber).</p></div>
+      <div><p>We set up a fast mobile site, or set up the booking tool you already pay for, using your prices and photos.</p></div>
+      <div><p>Every request reaches your phone right away, and customers get an instant confirmation.</p></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">Veyrcrest Solutions · Union County, NJ · All businesses, prices, phone numbers and reviews in these demos are fictional.</div>
+</footer>
+</body>
+</html>

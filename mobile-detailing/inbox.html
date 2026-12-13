@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Owner inbox (demo) | Gloss &amp; Go Mobile Detailing</title>
+<meta name="description" content="Demo view of the requests a business owner receives.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#6b2bd9">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<style>:root{--primary:#6b2bd9;--primary-dark:#4b1c9e;--accent:#19c2b0;--ink:#15121c;--surface:#f6f3fc;--font:system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;--heading-font:system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;}</style>
+</head>
+<body data-site="mobile-detailing" class="inbox-page">
+
+<div class="demo-banner" role="note">Demo website for a fictional business, made by Veyrcrest. Forms send nothing. <a href="inbox.html">See the owner's inbox view</a></div>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="Gloss &amp; Go Mobile Detailing home"><svg class="brand-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></svg><span>Gloss &amp; Go Mobile Detailing</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span class="visually-hidden">Menu</span></button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul><li><a href="index.html">Back to the site</a></li></ul>
+    </nav>
+    <a class="btn btn-call" href="tel:+19085550189"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span>(908)&nbsp;555&#8209;0189</span></a>
+  </div>
+</header>
+<main id="main" class="section">
+  <div class="container">
+    <h1 class="section-title">Owner inbox</h1>
+    <p class="section-sub">This is what Gloss &amp; Go would see after a customer sends a request. In this demo, requests stay in your own browser. On a real site they would arrive by email or text, or go straight into the client's booking software.</p>
+    <div class="inbox-actions">
+      <button class="btn btn-ghost" type="button" data-inbox-sample>Add 3 sample requests</button>
+      <button class="btn btn-ghost" type="button" data-inbox-export>Download as CSV</button>
+      <button class="btn btn-ghost" type="button" data-inbox-clear>Clear all</button>
+    </div>
+    <p class="inbox-count" role="status" aria-live="polite"></p>
+    <div class="inbox-list" data-inbox-list></div>
+  </div>
+</main>
+
+<footer class="site-footer" id="contact">
+  <div class="container footer-grid">
+    <div>
+      <p class="footer-brand"><svg class="brand-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></svg> Gloss &amp; Go Mobile Detailing</p>
+      <p>Showroom shine in your own driveway. We bring the water and the power.</p>
+      <p class="muted">Fully mobile since 2021. Fully insured. Policy details shown here on a real site.</p>
+    </div>
+    <div>
+      <h2 class="footer-h">Contact</h2>
+      <ul class="plain">
+        <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg> <a href="tel:+19085550189">(908)&nbsp;555&#8209;0189</a></li>
+        <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg> <a href="mailto:book@glossandgo.example.com">book@glossandgo.example.com</a></li>
+        <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Tue to Sun, 8 AM to 6 PM.</li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="footer-h">Service area</h2>
+      <p><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg> Scotch Plains, Fanwood, Westfield, Cranford, Berkeley Heights, New Providence, Union, Kenilworth and nearby towns in Union County, NJ.</p>
+    </div>
+  </div>
+  <div class="container footer-legal">
+    <p>&copy; <span data-year>2026</span> Gloss &amp; Go Mobile Detailing is a fictional business. This is a Veyrcrest demonstration site. Names, phone numbers, reviews and prices are samples.</p>
+  </div>
+</footer>
+<div class="mobile-bar">
+  <a class="btn btn-ghost" href="tel:+19085550189"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg> Call</a>
+  <a class="btn btn-primary" href="index.html#build">Build my detail</a>
+</div>
+<script>window.SITE_CONFIG = {"slug":"mobile-detailing","name":"Gloss & Go Mobile Detailing","shortName":"Gloss & Go","phone":"(908) 555-0189","serviceArea":["Scotch Plains","Fanwood","Westfield","Cranford","Berkeley Heights","New Providence","Union","Kenilworth"],"widget":"detail-builder","pricing":null,"booking":null,"detailing":{"vehicles":[{"id":"sedan","label":"Sedan or coupe","multiplier":1},{"id":"suv","label":"Small SUV or crossover","multiplier":1.2},{"id":"large","label":"Large SUV, truck or minivan","multiplier":1.4}],"packages":[{"id":"exterior","label":"Exterior Shine","price":99,"hours":1.5,"includes":["Hand wash","Wheels and tires","Spray wax","Windows"]},{"id":"interior","label":"Interior Reset","price":139,"hours":2,"includes":["Full vacuum","Steam clean surfaces","Windows inside","Door jambs"]},{"id":"full","label":"Full Detail","price":219,"hours":3.5,"includes":["Everything in Exterior and Interior","Clay bar","Sealant","Carpet shampoo"],"popular":true}],"addons":[{"id":"headlights","label":"Headlight restoration","price":79,"hours":0.75,"flat":true},{"id":"pethair","label":"Pet hair removal","price":45,"hours":0.5},{"id":"odor","label":"Odor treatment","price":59,"hours":0.5},{"id":"engine","label":"Engine bay clean","price":49,"hours":0.5,"flat":true},{"id":"ceramic","label":"1-year ceramic coating","price":249,"hours":2}],"slots":["8 AM","11 AM","2 PM"],"closedWeekdays":[1],"daysAhead":21,"note":"Sample prices for demonstration only. A real client sets their own."}};</script>
+<script src="app.js" defer></script>
+</body>
+</html>
